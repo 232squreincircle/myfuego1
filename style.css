@@ -179,7 +179,10 @@ CSS Flexbox creates responsive layouts for images, text, and other content. Reus
 .column img  {
    margin-top: 8px;
    vertical-align: middle;
-   width: 100%;
+   width: 90%;
+   aspect-ratio: 1/0.7;
+   object-fit: cover;
+   object-position: center;
  }
 
 /* CSS Grid Responsive layout - makes grid a one column-layout instead of two or three columns */
